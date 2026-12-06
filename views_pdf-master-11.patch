@@ -107,3 +107,14 @@ index 3ea80af..3c2ef01 100644
          '#open' => $keepDetailsOpen,
        ];
        $keepDetailsOpen = FALSE;
+diff --git a/src/Form/ViewsPdfTemplateForm.php b/src/Form/ViewsPdfTemplateForm.php
+index 1111111..2222222 100644
+--- a/src/Form/ViewsPdfTemplateForm.php
++++ b/src/Form/ViewsPdfTemplateForm.php
+@@ -65,5 +65,5 @@ class ViewsPdfTemplateForm extends EntityForm {
+       '#upload_location' => $this->config('views_pdf.settings')->get('template_path'),
+       '#upload_validators' => [
+-        'file_validate_extensions' => ['pdf'],
++        'FileExtension' => ['extensions' => 'pdf'],
+       ],
+     ];
