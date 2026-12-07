@@ -1,0 +1,22 @@
+diff --git a/CRM/Contribute/Form/Contribution/Confirm.php b/CRM/Contribute/Form/Contribution/Confirm.php
+index 821078da97..7c6b6d0396 100644
+--- a/CRM/Contribute/Form/Contribution/Confirm.php
++++ b/CRM/Contribute/Form/Contribution/Confirm.php
+@@ -128,7 +128,7 @@ class CRM_Contribute_Form_Contribution_Confirm extends CRM_Contribute_Form_Contr
+    * @return mixed|string
+    */
+   public function getMembershipSource(): mixed {
+-    $membershipSource = $this->getSubmittedValue('membership_source') ?: (ts('Online Contribution:') . $this->getContributionPageValue('frontend_title'));
++    $membershipSource = $this->getSubmittedValue('membership_source') ?: (ts('Wpłata online:') . $this->getContributionPageValue('frontend_title'));
+     return $membershipSource;
+   }
+ 
+@@ -186,7 +186,7 @@ class CRM_Contribute_Form_Contribution_Confirm extends CRM_Contribute_Form_Contr
+    * @throws \CRM_Core_Exception
+    */
+   public function getSource(): string {
+-    return ts('Online Contribution: %1', [1 => !empty($this->_pcpInfo['title']) ? $this->_pcpInfo['title'] : $this->getContributionPageValue('frontend_title')]);
++    return ts('Wpłata online: %1', [1 => !empty($this->_pcpInfo['title']) ? $this->_pcpInfo['title'] : $this->getContributionPageValue('frontend_title')]);
+   }
+ 
+   /**
